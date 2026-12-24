@@ -30,7 +30,7 @@ DIRECTIVE  : BUILD • AUTOMATE • SECURE
 - 💻 Software Development
 - 🤖 Artificial Intelligence
 - ⚙️ Automation Engineering
-- 🐧 Linux & Ubuntu
+- 🐧 Ubuntu & Windows
 - 🛡️ Cyber Security
 - 🚀 Building innovative digital systems
 
