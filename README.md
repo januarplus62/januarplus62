@@ -90,4 +90,6 @@ DIRECTIVE  : BUILD • AUTOMATE • SECURE
 
 `Stay curious. Build responsibly. Keep improving.`
 
+`Januar`
+
 </div>
