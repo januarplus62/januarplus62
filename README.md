@@ -90,6 +90,6 @@ DIRECTIVE  : BUILD • AUTOMATE • SECURE
 
 `Stay curious. Build responsibly. Keep improving.`
 
-`Januar`
+`Dani/Januar/UptoYou`
 
 </div>
