@@ -12,15 +12,11 @@
 
 ## About
 
-Full-stack developer building digital systems under the **NEXUS** name.
+<div align="center">
 
-| Focus | |
-|---|---|
-| 💻 **Software development** | Desktop, web and server applications |
-| 🤖 **Artificial intelligence** | AI-assisted development |
-| ⚙️ **Automation** | Scripts and services that run themselves |
-| 🐧 **Operating systems** | Ubuntu and Windows |
-| 🛡️ **Cyber security** | Defensive monitoring and auditing |
+<img src="assets/about.svg" width="400" alt="Full-stack developer building digital systems under the NEXUS name."> <img src="assets/focus.svg" width="400" alt="Focus: software development, artificial intelligence, automation, operating systems (Ubuntu and Windows), cyber security">
+
+</div>
 
 ## Languages and activity
 

@@ -27,6 +27,14 @@ TYPED = [
     "Linux | Cyber Security",
     "Building systems. Automating ideas.",
 ]
+INTRO = "Full-stack developer building digital systems under the NEXUS name."
+FOCUS = [      # title, detail, 24x24 line icon
+    ("Software development", "Desktop, web and server applications", "M8 6L2 12L8 18M16 6L22 12L16 18"),
+    ("Artificial intelligence", "AI-assisted development", "M7 7H17V17H7ZM10 7V3M14 7V3M10 21V17M14 21V17M7 10H3M7 14H3M21 10H17M21 14H17"),
+    ("Automation", "Scripts and services that run themselves", "M20 12A8 8 0 1 1 17 5.8M17 2V6H13M12 8V12L15 14"),
+    ("Operating systems", "Ubuntu and Windows", "M3 4H21V16H3ZM8 20H16M12 16V20"),
+    ("Cyber security", "Defensive monitoring and auditing", "M12 2L20 5V11C20 16 17 20 12 22C7 20 4 16 4 11V5ZM8.5 12L11 14.5L15.5 9.5"),
+]
 
 QUERY = """
 query($login: String!, $after: String) {
@@ -269,6 +277,46 @@ def repository(repo: dict, index: int) -> str:
     return svg(400, 176, f"{repo['name']}: {repo['description']}", "".join(out), css)
 
 
+def about() -> str:
+    """The NEXUS hub: data travels between the centre and its nodes, above the introduction."""
+    body, css = card(400, 340, 1.2)
+    cx, cy = 200, 118
+    out = [body, f'<defs><linearGradient id="n"><stop stop-color="{CYAN}"/><stop offset="1" stop-color="#B79CFF"/></linearGradient></defs>',
+           f'<circle class="ring" cx="{cx}" cy="{cy}" r="74" fill="none" stroke="{EDGE}" stroke-width="1.5" stroke-dasharray="3 9"/>',
+           f'<circle class="ring back" cx="{cx}" cy="{cy}" r="56" fill="none" stroke="{VIOLET}" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="60 28"/>']
+    for i, (dx, dy) in enumerate([(-140, -52), (140, -52), (-152, 40), (152, 40), (-84, -84), (84, -84)]):
+        x, y = cx + dx, cy + dy
+        path = f"M{x} {y}L{cx} {cy}" if i % 2 else f"M{cx} {cy}L{x} {y}"
+        out.append(f'<path d="{path}" stroke="#33456E"/><circle class="motion" r="3" fill="{CYAN}"><animateMotion dur="{2.4 + i * 0.3:.1f}s" '
+                   f'begin="-{i * 0.6:.1f}s" repeatCount="indefinite" path="{path}"/></circle>'
+                   f'<circle class="pulse" style="animation-delay:-{i * 0.5:.1f}s" cx="{x}" cy="{y}" r="6" fill="{VIOLET if i % 2 else CYAN}"/>')
+    out.append(f'<circle class="wave motion" cx="{cx}" cy="{cy}" r="44" fill="none" stroke="{CYAN}" stroke-width="2"/>'
+               f'<circle cx="{cx}" cy="{cy}" r="44" fill="{BG}" stroke="{CYAN}" stroke-width="2"/>'
+               f'<text x="{cx}" y="{cy + 7}" text-anchor="middle" font-size="20" font-weight="800" letter-spacing="1" style="fill:url(#n)">NEXUS</text>')
+    for i, line in enumerate(["Full-stack developer", "building digital systems", f'under the <tspan font-weight="800" fill="{CYAN}">NEXUS</tspan> name.']):
+        out.append(f'<text class="line" style="animation-delay:{0.3 + i * 0.5:.1f}s" x="{cx}" y="{250 + i * 31}" text-anchor="middle" font-size="22">{line}</text>')
+    css += ("@keyframes ring{to{transform:rotate(360deg)}}.ring{transform-box:fill-box;transform-origin:center;animation:ring 24s linear infinite}"
+            ".back{animation-duration:12s;animation-direction:reverse}@keyframes pulse{50%{opacity:.35}}.pulse{animation:pulse 3s ease-in-out infinite}"
+            "@keyframes wave{from{transform:scale(1);opacity:.8}to{transform:scale(1.9);opacity:0}}.wave{transform-box:fill-box;transform-origin:center;animation:wave 3s ease-out infinite}"
+            "@keyframes line{from{opacity:0;transform:translateY(12px)}}.line{animation:line .8s ease-out backwards}")
+    return svg(400, 340, INTRO, "".join(out), css)
+
+
+def focus() -> str:
+    """Focus areas, highlighted one after another."""
+    body, css = card(400, 340, 3.4)
+    out = [body, '<text x="24" y="40" font-size="19" font-weight="700">Focus</text>']
+    for i, (title, detail, icon) in enumerate(FOCUS):
+        y, delay = 56 + i * 54, i * 2
+        out.append(f'<g class="lit motion" style="animation-delay:{delay}s"><rect x="14" y="{y}" width="372" height="50" rx="10" fill="{TRACK}"/>'
+                   f'<rect x="14" y="{y + 11}" width="3" height="28" rx="1.5" fill="{CYAN}"/></g>'
+                   f'<g transform="translate(28 {y + 13})" fill="none" stroke="{CYAN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{icon}"/></g>'
+                   f'<text x="68" y="{y + 22}" font-size="16" font-weight="600">{escape(title)}</text>'
+                   f'<text class="m" x="68" y="{y + 41}" font-size="14">{escape(detail)}</text>')
+    css += f"@keyframes lit{{0%,20%,100%{{opacity:0}}3%,17%{{opacity:1}}}}.lit{{opacity:0;animation:lit {2 * len(FOCUS)}s linear infinite}}"
+    return svg(400, 340, "Focus: " + "; ".join(f"{t}: {d}" for t, d, _ in FOCUS), "".join(out), css)
+
+
 def footer() -> str:
     def wave(y: int, amp: int) -> str:
         return f"M0 {y}" + "".join(f"q105 {-amp if i % 2 == 0 else amp} 210 0" for i in range(8)) + "V110H0Z"
@@ -291,7 +339,7 @@ def replace_block(readme: str, name: str, content: str) -> str:
 
 def build(data: dict, readme: str) -> tuple[dict[str, str], str]:
     files = {"assets/header.svg": header(data), "assets/ticker.svg": ticker(data), "assets/languages.svg": languages(data),
-             "assets/activity.svg": activity(data), "assets/footer.svg": footer()}
+             "assets/activity.svg": activity(data), "assets/about.svg": about(), "assets/focus.svg": focus(), "assets/footer.svg": footer()}
     cards = []
     for i, repo in enumerate(data["repos"]):
         path = f"assets/repos/{repo['name']}.svg"
