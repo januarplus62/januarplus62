@@ -41,7 +41,7 @@
 <div align="center">
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/januarplus62/Nexus-Monitoring-Rumah"><img src="assets/repos/Nexus-Monitoring-Rumah.svg" width="400" alt="Nexus-Monitoring-Rumah"></a> <a href="https://github.com/januarplus62/PKW"><img src="assets/repos/PKW.svg" width="400" alt="PKW"></a> <a href="https://github.com/januarplus62/Tampilan-Ubuntu"><img src="assets/repos/Tampilan-Ubuntu.svg" width="400" alt="Tampilan-Ubuntu"></a> <a href="https://github.com/januarplus62/AditCleaner"><img src="assets/repos/AditCleaner.svg" width="400" alt="AditCleaner"></a> <a href="https://github.com/januarplus62/AnimasiAiByClaude"><img src="assets/repos/AnimasiAiByClaude.svg" width="400" alt="AnimasiAiByClaude"></a>
+<a href="https://github.com/januarplus62/nexus-gmail-sender"><img src="assets/repos/nexus-gmail-sender.svg" width="400" alt="nexus-gmail-sender"></a> <a href="https://github.com/januarplus62/Nexus-Monitoring-Rumah"><img src="assets/repos/Nexus-Monitoring-Rumah.svg" width="400" alt="Nexus-Monitoring-Rumah"></a> <a href="https://github.com/januarplus62/PKW"><img src="assets/repos/PKW.svg" width="400" alt="PKW"></a> <a href="https://github.com/januarplus62/Tampilan-Ubuntu"><img src="assets/repos/Tampilan-Ubuntu.svg" width="400" alt="Tampilan-Ubuntu"></a> <a href="https://github.com/januarplus62/AditCleaner"><img src="assets/repos/AditCleaner.svg" width="400" alt="AditCleaner"></a> <a href="https://github.com/januarplus62/AnimasiAiByClaude"><img src="assets/repos/AnimasiAiByClaude.svg" width="400" alt="AnimasiAiByClaude"></a>
 <!-- PROJECTS:END -->
 
 </div>
