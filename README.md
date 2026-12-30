@@ -23,7 +23,7 @@
 <div align="center">
 
 <!-- STATS:START -->
-<img src="assets/languages.svg" width="400" alt="Languages: Python, C#, JavaScript, Shell, CSS, PowerShell, NSIS, Inno Setup, YARA, HTML"> <img src="assets/activity.svg" width="400" alt="Activity">
+<img src="assets/languages.svg" width="400" alt="Languages: Python, C#, JavaScript, Shell, TypeScript, CSS, PowerShell, NSIS, Inno Setup, HTML, YARA"> <img src="assets/activity.svg" width="400" alt="Activity">
 <!-- STATS:END -->
 
 </div>
@@ -41,7 +41,7 @@
 <div align="center">
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/januarplus62/nexus-security"><img src="assets/repos/nexus-security.svg" width="400" alt="nexus-security"></a> <a href="https://github.com/januarplus62/nexus-gmail-sender"><img src="assets/repos/nexus-gmail-sender.svg" width="400" alt="nexus-gmail-sender"></a> <a href="https://github.com/januarplus62/Nexus-Monitoring-Rumah"><img src="assets/repos/Nexus-Monitoring-Rumah.svg" width="400" alt="Nexus-Monitoring-Rumah"></a> <a href="https://github.com/januarplus62/PKW"><img src="assets/repos/PKW.svg" width="400" alt="PKW"></a> <a href="https://github.com/januarplus62/Tampilan-Ubuntu"><img src="assets/repos/Tampilan-Ubuntu.svg" width="400" alt="Tampilan-Ubuntu"></a> <a href="https://github.com/januarplus62/AditCleaner"><img src="assets/repos/AditCleaner.svg" width="400" alt="AditCleaner"></a> <a href="https://github.com/januarplus62/AnimasiAiByClaude"><img src="assets/repos/AnimasiAiByClaude.svg" width="400" alt="AnimasiAiByClaude"></a>
+<a href="https://github.com/januarplus62/darkness-hacking-portfolio"><img src="assets/repos/darkness-hacking-portfolio.svg" width="400" alt="darkness-hacking-portfolio"></a> <a href="https://github.com/januarplus62/Nexus-Monitoring-Rumah"><img src="assets/repos/Nexus-Monitoring-Rumah.svg" width="400" alt="Nexus-Monitoring-Rumah"></a> <a href="https://github.com/januarplus62/nexus-security"><img src="assets/repos/nexus-security.svg" width="400" alt="nexus-security"></a> <a href="https://github.com/januarplus62/nexus-gmail-sender"><img src="assets/repos/nexus-gmail-sender.svg" width="400" alt="nexus-gmail-sender"></a> <a href="https://github.com/januarplus62/PKW"><img src="assets/repos/PKW.svg" width="400" alt="PKW"></a> <a href="https://github.com/januarplus62/Tampilan-Ubuntu"><img src="assets/repos/Tampilan-Ubuntu.svg" width="400" alt="Tampilan-Ubuntu"></a> <a href="https://github.com/januarplus62/AditCleaner"><img src="assets/repos/AditCleaner.svg" width="400" alt="AditCleaner"></a> <a href="https://github.com/januarplus62/AnimasiAiByClaude"><img src="assets/repos/AnimasiAiByClaude.svg" width="400" alt="AnimasiAiByClaude"></a>
 <!-- PROJECTS:END -->
 
 </div>
